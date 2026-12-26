@@ -1,0 +1,16 @@
+{
+ "created": "2026-12-21T07:01:58.015886+11:00",
+ "files": {
+  "work/klaus/lock.json": "e6612d0bf39673a5eada2414fd9b9447b61052885922af3af212a6ee64753f82",
+  "work/klaus/calibration.json": "b7ae98604cf53375c368e0fe91195c32e6b32e2ebddca440339b1034b70d0682",
+  "work/klaus/geometry.json": "5b05c60021f510ae806770f8803071c9fdccbd0ba0e188e4aaae5cf601d78dbf",
+  "work/klaus/instrument.py": "2ee3c9b41b6df616e1cdb2c84515c8440df99ef47c5f42f3f1dbf7b9f0156174",
+  "work/klaus/investigate.py": "1420846b4d365547c46e826481165e849cf2e2f28e4e7f40daf9c0d2e74aac7b",
+  "work/klaus/scan.cjs": "30dc28747d1190c410b2f932285a3f24e0d1fb7057d335f670ff65922856845b",
+  "work/klaus/eligibility.py": "6ad8064dd02ac62c5bf23de0bd6ed9cd5c8de2d29036c46c1e65fed00568b187",
+  "work/klaus/measure.py": "3ead1f24f3aff8c7569482ac09d384f6e28c09d777a1621984f0340c2e6ec4c7",
+  "work/klaus/panels.py": "6d0958b20bec1d9f3d1fd688217ca1b50735ea8e9ff1ec098c9310008808c9f8",
+  "work/klaus/trigger.py": "f46b3ae04ee9df809cd570fc4c46eba8b6f2a46fafdf14ff219f6c011d11a303",
+  "work/klaus/blind.py": "3ade4f67ce56d93ba4ce0b49589941d91bf1f7fd347bd6dcd876af2294d4b3bb"
+ }
+}

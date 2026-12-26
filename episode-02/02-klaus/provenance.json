@@ -1,0 +1,56 @@
+[
+ {
+  "pass_no": 1,
+  "batch": "batch01",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "count": 92,
+  "log_sha256": "d30b3c2036487e368a910cb736db0f869669654995746cdf3b30724246f79cf5",
+  "output_sha256": "3390a4951692ab7098fe8d0ad2bb61d38316a617000436b3e1c6e5c204a9c204"
+ },
+ {
+  "pass_no": 1,
+  "batch": "batch02",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "count": 92,
+  "log_sha256": "b635571b295d19e841a896d14cbff514391dc30539c3d126813be868eae1ba11",
+  "output_sha256": "e35a4d7bf9647790eb05d236b404877505cbc319ef3b96801453248ffaf7d217"
+ },
+ {
+  "pass_no": 1,
+  "batch": "batch03",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "count": 91,
+  "log_sha256": "0051bddc7caf7d30e11c046cf7f62b9bdfff951f86baa395b04fb0a0e8ba6f5d",
+  "output_sha256": "1830a88f3c6e0c96547874991e5ceb5da5ef24b0a1edb2d3fc129357281c228f"
+ },
+ {
+  "pass_no": 2,
+  "batch": "batch01",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "count": 92,
+  "log_sha256": "90fb9f069847d0a633ef0a71767989d427166b4f78c760057f7e65d4b7f76342",
+  "output_sha256": "836d90ca7e924f09ae31076b73d9c645527d5ee193d47a4d574e91d41f16efa1"
+ },
+ {
+  "pass_no": 2,
+  "batch": "batch02",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "count": 92,
+  "log_sha256": "5ac1922b72590972ceccad069fd3b5fb02a4650461d1cafbb5ab82b67c19395e",
+  "output_sha256": "f36734e37dd3c8b8c537cffd1eca5daa2ccf71290fa4aa0234e8a9773626cced"
+ },
+ {
+  "pass_no": 2,
+  "batch": "batch03",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "count": 91,
+  "log_sha256": "37d15be7df952cf1536ae6a8b3144c7427f1f528d5877e2432dfb3038a66fa1b",
+  "output_sha256": "4b85b56f87e1561a402f2fe6af612b2aa7a2e0f790ab0ad351aec56e28356b84"
+ }
+]

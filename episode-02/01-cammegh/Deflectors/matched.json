@@ -1,0 +1,38 @@
+{
+  "matched": {
+    "n": 380,
+    "centre": 80,
+    "own": 96,
+    "control": 96
+  },
+  "all": {
+    "n": 499,
+    "centre": 103,
+    "own": 126,
+    "control": 123
+  },
+  "measured_vs_astra_M_control": {
+    "n": 380,
+    "early": 81,
+    "measured": 116,
+    "only_measured": 90,
+    "only_early": 55,
+    "delta": 0.09210526315789473,
+    "block95": [
+      0.02150393496497449,
+      0.16243813451776634
+    ]
+  },
+  "measured_vs_astra_M_uniform17": {
+    "n": 380,
+    "early": 80,
+    "measured": 109,
+    "only_measured": 83,
+    "only_early": 54,
+    "delta": 0.07631578947368421,
+    "block95": [
+      -0.005249689183588893,
+      0.15920398009950248
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "created": "2026-12-21T07:24:26.445046+11:00",
+ "files": {
+  "work/klaus/attempts.csv": "61bda0262e26f75861b49b0390992b37aa8afb5bde2fb341507d283a921e984a",
+  "work/klaus/lock.json": "e6612d0bf39673a5eada2414fd9b9447b61052885922af3af212a6ee64753f82",
+  "work/klaus/calibration.json": "b7ae98604cf53375c368e0fe91195c32e6b32e2ebddca440339b1034b70d0682",
+  "work/klaus/sensor-lock.json": "687fcb6f3fc7ced33ae6235de606cb7f414c15a256600a6f92d255a82eac470b",
+  "work/klaus/blind.py": "3ade4f67ce56d93ba4ce0b49589941d91bf1f7fd347bd6dcd876af2294d4b3bb",
+  "work/klaus/pass1/requests/batch01/forecast.txt": "8967d44bcbc38a2a0ed82cb29e257a327ade250d55ebeab850f0655009e8d13e",
+  "work/klaus/pass1/requests/batch01/form.json": "269c8687ea864616242e761b7dc8c6352c2ab512fe3b79041c450663b8f19dc6",
+  "work/klaus/pass1/requests/batch02/forecast.txt": "fd0bea8b8d9593c9a97e523e8bbdd12f28527766b19ef43353664aa0d775d0d2",
+  "work/klaus/pass1/requests/batch02/form.json": "269c8687ea864616242e761b7dc8c6352c2ab512fe3b79041c450663b8f19dc6",
+  "work/klaus/pass1/requests/batch03/forecast.txt": "a21c9b3b5bd0c2fd8419f1c216530049f7ae4d2889fbf16d541c7920b770ae16",
+  "work/klaus/pass1/requests/batch03/form.json": "269c8687ea864616242e761b7dc8c6352c2ab512fe3b79041c450663b8f19dc6",
+  "work/klaus/pass1/analysis/key.json": "609b3dcf3f05c39f3085cdf7cbff5f65c3e6acb9fd33af5834953f70d612af2f",
+  "work/klaus/pass1/analysis/before.json": "c11647b3694f47f328236e7e8fc35b27aab461f45c1cc88275a760a62096301e",
+  "work/klaus/pass1/ask.py": "719fa5741e3aa65789aa9455f8d67ba594528ead321ad4a4454c26a5d349d5bc",
+  "work/klaus/pass2/requests/batch01/forecast.txt": "191636164c434daeceb422c46f2735f546606963e397ee44cd99cbf217809623",
+  "work/klaus/pass2/requests/batch01/form.json": "10311fcae847f298a97a9267d6670b72f04bbadd9caf1aa8cd4f7b9f2de9dcc7",
+  "work/klaus/pass2/requests/batch02/forecast.txt": "8fda610289570f3926444c55ffb69612be549ea5b7190722cfd288c124c93d57",
+  "work/klaus/pass2/requests/batch02/form.json": "10311fcae847f298a97a9267d6670b72f04bbadd9caf1aa8cd4f7b9f2de9dcc7",
+  "work/klaus/pass2/requests/batch03/forecast.txt": "b19ee0aaa3eb6cabd423ba1681ca73b0cc6f8e7f71906506a104c858c894f0e8",
+  "work/klaus/pass2/requests/batch03/form.json": "10311fcae847f298a97a9267d6670b72f04bbadd9caf1aa8cd4f7b9f2de9dcc7",
+  "work/klaus/pass2/analysis/key.json": "609b3dcf3f05c39f3085cdf7cbff5f65c3e6acb9fd33af5834953f70d612af2f",
+  "work/klaus/pass2/analysis/before.json": "bcb8df74ea63e2df04e954d7cabe4f3d2fe71f2ac5884ef58c07126515314651",
+  "work/klaus/pass2/ask.py": "698f2e9948b128bc8cbfae92ebda9368991b10d6cfbfa3157e0f81ca245644c8"
+ }
+}

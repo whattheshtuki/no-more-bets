@@ -1,0 +1,13 @@
+{
+ "created": "2026-12-22T00:29:23.169265+11:00",
+ "files": {
+  "work/fresh3700/score.py": "129e7944c1301ab5461485002ef236a2c7ba7606dc11de41db6d87e2da75b74c",
+  "work/fresh3700/labels-lock.json": "18fd217a2ba475377a6f5e3d09857358811c1fb9cf737ead3066d5053b3cba75",
+  "work/fresh3700/predictions-lock.json": "2690705b082ec0a00a8cbc6c30b9c9d749e91724f247b7cdcdb3957eda3710b8",
+  "work/fresh3700/statistics3700.py": "ed142be55ebb0ed638893fc52495790d921fa30da2df51d9f6fedf8347222d4b",
+  "outputs/Fresh-3700/Scored-calls.csv": "c4916de1fa70ac15c563cd0cdbb44be3715e31ef2b86d2a11f1df34df3442a2b",
+  "outputs/Fresh-3700/Summary.json": "57df26ba51475fcd25f803e786f65bda885355b2b3ff6067fa3949f1151a126b",
+  "outputs/Fresh-3700/Sessions.csv": "dc57415abdeca49cb98df8785d5ea49e07cc4f97584404b696dcd137a07ad5a6",
+  "outputs/Fresh-3700/Eligibility.csv": "b67a6c5d7c359d4575af87df23942992e4b8afcbec925e20694c117433e4c4be"
+ }
+}

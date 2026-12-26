@@ -1,0 +1,9 @@
+# Crossing and deflector test
+
+The original 974 anonymous inputs, mapping and three labelled calibration rows stay fixed. Keep the original pocket forecasts. A fresh blind Astra 6.3 pass on these rows requests centiseconds to first inward crossing, a camera angle and a conditional remaining offset. No test labels, test times, source identifiers, end results or real spin numbers are model inputs. All scores on this previously studied recording are exploratory. Blinding refers to the predictor.
+
+Compare the time forecast to the original three-spin median of 5.80 seconds on the same valid tracks. Primary timing metric is median absolute error. Also report mean absolute error, within 0.10 and 0.25 seconds, coverage and direction, sensitivity to track quality and uncertainty in crossing location. The marker is the first credible inward passage at roughly 93% of the outer running radius. It is distinct from an observed impact.
+
+On independently identified crossings, compare the original frozen M to the physical pocket at the line, both exact and within four positions. Compare to the earlier 28-position control. Evaluate the new predicted camera angle and identity of the nearest of eight deflectors. Treat distance to the nearest projected centre as a proxy. For all 974 calls keep original M and replace only the second step with the new B. Compare against the original two-step calls, fixed 17 and simple control on matched spins. Different prompts cannot isolate an effect of providing geometry.
+
+Use a separate chronological split for exploratory local models. Use earlier cases through spin 500 for fitting and later cases from 501 onward for evaluation only. Keep all measurements after the trigger out of early prediction. Compare measured and estimated inputs to test where information is lost. Do not combine scores from the idealised and early tests. Keep all original reports and results intact.

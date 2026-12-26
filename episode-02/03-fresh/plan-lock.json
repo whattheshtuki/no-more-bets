@@ -1,0 +1,17 @@
+{
+ "created": "2026-12-21T08:05:28.200933+11:00",
+ "files": {
+  "work/fresh3700/Protocol.md": "f853c083149699f3b9ff406180f4a63075438ed89256a4cd9407fc6394bb9ee2",
+  "work/fresh3700/candidates.json": "ee9b27920f6ba260ec406770831feb7763fdc0f21a49474a3d0e92225c033b0e",
+  "work/fresh3700/lock.py": "679b560dc17be3cefef96011e691a36705510e5d47f79d2feeb6ff6637e58e96",
+  "work/klaus/trigger.py": "f46b3ae04ee9df809cd570fc4c46eba8b6f2a46fafdf14ff219f6c011d11a303",
+  "work/klaus/blind.py": "3ade4f67ce56d93ba4ce0b49589941d91bf1f7fd347bd6dcd876af2294d4b3bb",
+  "work/klaus/run_blind.py": "a95ddfb45c97043c5bffda69ae57ef0c4db4ce7a79ec93b45865287c29ba09b7",
+  "work/klaus/pass1-forecast.txt": "60c46c33373156c062353c4a7ad70078609bf5fe64de27ce16c09051a23e17dc",
+  "work/klaus/pass1-form.json": "269c8687ea864616242e761b7dc8c6352c2ab512fe3b79041c450663b8f19dc6",
+  "work/klaus/pass2-forecast.txt": "e0e9f21b7a3a1f230bf909ade1f2309f3d9205de465c901ff381dc59076e4421",
+  "work/klaus/pass2-form.json": "10311fcae847f298a97a9267d6670b72f04bbadd9caf1aa8cd4f7b9f2de9dcc7",
+  "work/klaus/pass1/ask.py": "719fa5741e3aa65789aa9455f8d67ba594528ead321ad4a4454c26a5d349d5bc",
+  "work/klaus/pass2/ask.py": "698f2e9948b128bc8cbfae92ebda9368991b10d6cfbfa3157e0f81ca245644c8"
+ }
+}

@@ -1,3 +1,6 @@
+> **[Episode 2 · Pick Your Nine](episode-02/README.md)** · [Watch the video](https://www.youtube.com/watch?v=SQuv6AFFcpQ)
+> We tried the rule on 3,700 more spins. Check the predictions, the 905 wins and the 925 we needed to break even.
+
 # No More Bets · Can you reproduce the pause effect?
 
 [Watch the experiment](https://www.youtube.com/watch?v=Soglvhu5Z_Y) · [Try a spin at 1:25](https://www.youtube.com/watch?v=Soglvhu5Z_Y&t=85s) · [See who chose the pause at 5:49](https://www.youtube.com/watch?v=Soglvhu5Z_Y&t=349s)
