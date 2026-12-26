@@ -1,0 +1,1 @@
+{"type": "object", "properties": {"calls": {"type": "array", "items": {"type": "object", "properties": {"case": {"type": "integer"}, "cs": {"type": "integer"}, "A": {"type": "integer"}, "B": {"type": "integer"}}, "required": ["case", "cs", "A", "B"], "additionalProperties": false}}}, "required": ["calls"], "additionalProperties": false}
