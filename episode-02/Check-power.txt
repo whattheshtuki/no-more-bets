@@ -1,0 +1,21 @@
+Paired Counter({(0, 0): 2602, (1, 1): 723, (1, 0): 193, (0, 1): 182}) 0.6056356932966567
+Pockets swapped per spin, capped at 9 [(0, 948), (1, 1286), (2, 708), (3, 295), (4, 114), (5, 56), (6, 40), (7, 16), (8, 20), (9, 217)] net wins [(0, 0), (1, -20), (2, 0), (3, 7), (4, -1), (5, -6), (6, 1), (7, 0), (8, 6), (9, 2)]
+Average common numbers 7.165405405405405
+95% interval for hit rate ConfidenceInterval(low=np.float64(0.23081517337522314), high=np.float64(0.2587785838783116))
+Number above counts to reject 944 969
+Chance comparison and break-even comparison 0.4303013019514654 0.7814379846435549
+>= 944 rate 0.243243 expected 900.0 power 0.0483405
+>= 944 rate 0.25 expected 925.0 power 0.2407245
+>= 944 rate 0.2525 expected 934.25 power 0.3621342
+>= 944 rate 0.255 expected 943.5 power 0.4987709
+>= 944 rate 0.26 expected 962.0 power 0.755472
+>= 944 rate 0.271047 expected 1002.875 power 0.9863487
+80% power at 0.2610834424327503
+>= 969 rate 0.243243 expected 900.0 power 0.0045772
+>= 969 rate 0.25 expected 925.0 power 0.0498586
+>= 969 rate 0.2525 expected 934.25 power 0.0978341
+>= 969 rate 0.255 expected 943.5 power 0.1727624
+>= 969 rate 0.26 expected 962.0 power 0.4026738
+>= 969 rate 0.271047 expected 1002.875 power 0.8985163
+80% power at 0.26789031712340533
+If first rate were real 1002.8747433264887 chance of 905 or less 0.00013782172658385704
