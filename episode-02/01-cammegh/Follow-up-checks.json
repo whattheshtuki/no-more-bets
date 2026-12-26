@@ -1,0 +1,191 @@
+{
+  "direction": {
+    "mean": 239.1951,
+    "p_ge": 0.0034,
+    "interval": [
+      221.0,
+      256.0249999999978
+    ]
+  },
+  "direction_and_100_spins": {
+    "mean": 241.5121,
+    "p_ge": 0.0058,
+    "interval": [
+      225.0,
+      259.0
+    ]
+  },
+  "direction_and_prompt": {
+    "mean": 238.41035,
+    "p_ge": 0.00195,
+    "interval": [
+      222.0,
+      255.0
+    ]
+  },
+  "direction_and_rotor_001": {
+    "mean": 247.31605,
+    "p_ge": 0.0173,
+    "interval": [
+      232.0,
+      262.0
+    ]
+  },
+  "direction_and_original_B": {
+    "mean": 243.89175,
+    "p_ge": 0.0068,
+    "interval": [
+      229.0,
+      259.0
+    ]
+  },
+  "results": {
+    "correct": {
+      "new": {
+        "hits": 30,
+        "count": 110,
+        "rate": 0.27273
+      },
+      "original": {
+        "hits": 30,
+        "count": 110,
+        "rate": 0.27273
+      }
+    },
+    "wrong": {
+      "new": {
+        "hits": 128,
+        "count": 507,
+        "rate": 0.25247
+      },
+      "original": {
+        "hits": 121,
+        "count": 507,
+        "rate": 0.23866
+      }
+    },
+    "time_within_10": {
+      "new": {
+        "hits": 22,
+        "count": 84,
+        "rate": 0.2619
+      },
+      "original": {
+        "hits": 14,
+        "count": 84,
+        "rate": 0.16667
+      }
+    },
+    "time_over_10": {
+      "new": {
+        "hits": 136,
+        "count": 533,
+        "rate": 0.25516
+      },
+      "original": {
+        "hits": 137,
+        "count": 533,
+        "rate": 0.25704
+      }
+    },
+    "first487": {
+      "new": {
+        "hits": 127,
+        "count": 487,
+        "rate": 0.26078
+      },
+      "original": {
+        "hits": 125,
+        "count": 487,
+        "rate": 0.25667
+      }
+    },
+    "last487": {
+      "new": {
+        "hits": 137,
+        "count": 487,
+        "rate": 0.28131
+      },
+      "original": {
+        "hits": 122,
+        "count": 487,
+        "rate": 0.25051
+      }
+    },
+    "cw": {
+      "new": {
+        "hits": 133,
+        "count": 488,
+        "rate": 0.27254
+      },
+      "original": {
+        "hits": 126,
+        "count": 488,
+        "rate": 0.2582
+      }
+    },
+    "ccw": {
+      "new": {
+        "hits": 131,
+        "count": 486,
+        "rate": 0.26955
+      },
+      "original": {
+        "hits": 121,
+        "count": 486,
+        "rate": 0.24897
+      }
+    }
+  },
+  "p_ge_even": 0.0703746,
+  "q95": 0.24764,
+  "speed_approximation": {
+    "within2": {
+      "hits": 357,
+      "count": 499,
+      "rate": 0.71543
+    },
+    "hits": {
+      "hits": 122,
+      "count": 499,
+      "rate": 0.24449
+    },
+    "original": {
+      "hits": 139,
+      "count": 499,
+      "rate": 0.27856
+    }
+  },
+  "block": {
+    "20": {
+      "rate": [
+        0.2446,
+        0.2975
+      ],
+      "gain": [
+        -0.00513,
+        0.03996
+      ]
+    },
+    "40": {
+      "rate": [
+        0.24308,
+        0.30051
+      ],
+      "gain": [
+        -0.00776,
+        0.04206
+      ]
+    },
+    "80": {
+      "rate": [
+        0.24566,
+        0.29717
+      ],
+      "gain": [
+        -0.00513,
+        0.04139
+      ]
+    }
+  }
+}
