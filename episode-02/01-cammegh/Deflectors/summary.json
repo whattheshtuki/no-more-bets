@@ -1,0 +1,107 @@
+{
+  "primary": {
+    "n": 380,
+    "uniform17": 109,
+    "control": 116,
+    "phase": 115,
+    "nominal": 114,
+    "raw_phase": 113,
+    "camera": 109,
+    "phase_only": 43,
+    "control_only": 44,
+    "delta": -0.002631578947368421,
+    "p": 0.584813495157123,
+    "mean_log_gain": -0.014649871397769021
+  },
+  "high": {
+    "n": 312,
+    "uniform17": 92,
+    "control": 98,
+    "phase": 98,
+    "nominal": 99,
+    "raw_phase": 96,
+    "camera": 92,
+    "phase_only": 39,
+    "control_only": 39,
+    "delta": 0.0,
+    "p": 0.5450267740627379,
+    "mean_log_gain": -0.014362218985563316
+  },
+  "near": {
+    "n": 123,
+    "uniform17": 41,
+    "control": 44,
+    "phase": 39,
+    "nominal": 39,
+    "raw_phase": 39,
+    "camera": 37,
+    "phase_only": 5,
+    "control_only": 10,
+    "delta": -0.04065040650406504,
+    "p": 0.940765380859375,
+    "mean_log_gain": -0.038168856238905
+  },
+  "far": {
+    "n": 257,
+    "uniform17": 68,
+    "control": 72,
+    "phase": 76,
+    "nominal": 75,
+    "raw_phase": 74,
+    "camera": 72,
+    "phase_only": 38,
+    "control_only": 34,
+    "delta": 0.01556420233463035,
+    "p": 0.36197407287345706,
+    "mean_log_gain": -0.0033937035555132813
+  },
+  "cw": {
+    "n": 183,
+    "uniform17": 55,
+    "control": 64,
+    "phase": 61,
+    "nominal": 59,
+    "raw_phase": 61,
+    "camera": 59,
+    "phase_only": 1,
+    "control_only": 4,
+    "delta": -0.01639344262295082,
+    "p": 0.96875,
+    "mean_log_gain": -0.032880110837368075
+  },
+  "ccw": {
+    "n": 197,
+    "uniform17": 54,
+    "control": 52,
+    "phase": 54,
+    "nominal": 55,
+    "raw_phase": 52,
+    "camera": 50,
+    "phase_only": 42,
+    "control_only": 40,
+    "delta": 0.01015228426395939,
+    "p": 0.45607830377630143,
+    "mean_log_gain": 0.0022848180308940574
+  },
+  "block95": {
+    "delta": [
+      -0.05063291139240506,
+      0.044854881266490766
+    ],
+    "log_gain": [
+      -0.03042798062468735,
+      0.0032912675573878417
+    ]
+  },
+  "phase_changed": 314,
+  "closest_mark_counts": {
+    "4": 27,
+    "2": 69,
+    "5": 47,
+    "0": 13,
+    "7": 69,
+    "1": 107,
+    "3": 34,
+    "6": 14
+  }
+}
