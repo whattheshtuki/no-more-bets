@@ -1,0 +1,29 @@
+{
+ "created": "2026-12-22T00:28:58.691138+11:00",
+ "files": {
+  "work/fresh3700/predictions-lock.json": "2690705b082ec0a00a8cbc6c30b9c9d749e91724f247b7cdcdb3957eda3710b8",
+  "work/fresh3700/labels.csv": "d4d15911f01b3835cd63a59f203ae2fd13762c0dd97074fc935b2b522cba0b54",
+  "work/fresh3700/transcription.json": "581eaa748b2833f535f0437176d9189c31db2aa20f71001bc6ed14014cf57a81",
+  "work/fresh3700/outcomes.py": "4d566d17bef4b56727bab50da0dbde2881bc5d644447cf46efcdb621acfb30ff",
+  "work/fresh3700/audit_numbers.py": "399dca7105dcc37b0481f4536de93c9f40788cac181f0e6907547c0213fb515d",
+  "work/fresh3700/verify_labels.py": "5a08cf3dd465059430b12977c308f242a77e183c060a9ff0942f2eae7622b488",
+  "work/fresh3700/statistics3700.py": "ed142be55ebb0ed638893fc52495790d921fa30da2df51d9f6fedf8347222d4b",
+  "work/fresh3700/day11/digits.npz": "24b06b672a5d69afa047c664193ed176755ed6e9632891cf25db086ccb3473ed",
+  "work/fresh3700/day12/digits.npz": "b33c4f1270ed561aa05649035d62b9395e1768eecfd3b4eca2b4a997bb996789",
+  "work/fresh3700/day13/digits.npz": "a3969bdbea94065549cff19b77ecf55740c5db51e0df91c472453afc87cd755d",
+  "work/fresh3700/day14/digits.npz": "7ae58bbc704a3e9bfad8076ad0dbc45d4ebef6bb2669e71e878f489c26ea3928",
+  "work/fresh3700/day15/digits.npz": "9b677abaef91a09e2849ee93d9f32323981d9c7a96e7705e40072426f853afcb",
+  "work/fresh3700/day23/digits.npz": "d326e0e7af47437c1ea8ccb4aacc3e3ea14b2ebe04d80c65119b639e337a3285",
+  "work/fresh3700/day24/digits.npz": "0e4113c5c5a1ac9d90fefd019d7f3f343fcd876c5ca88e40fbccad40b9d5118d",
+  "work/fresh3700/day25/digits.npz": "13e5e4a827be25c66619fcd3a880ba7c8119b7b0242d0080035ec74119cbd42c",
+  "work/fresh3700/day26/digits.npz": "99fb8af1dc24eef76c85f50703cd85eb6d70639aaca5b695b03660815565e7e9",
+  "work/fresh3700/day27/digits.npz": "8189768eb4ab046d87106b2df193145303fb3e1aa5386be7b0e852c8cde23496",
+  "work/fresh3700/day34/digits.npz": "c15ec172dd7542c537402ce0f6c320d7b25b79c53b2df1f17f00159f54789ba7",
+  "work/fresh3700/day35/digits.npz": "7d7c9a67f08df6d55a0160e5a0bdca0d8016e723ae5ad503f0e26992fd30584a",
+  "work/fresh3700/day36/digits.npz": "e2a4915db243dbacb7bb9b33fa6348288634e1e25a4088f11056312bb872ca70",
+  "work/fresh3700/day37/digits.npz": "8fdd6985af2aba89bd02ae3ba8f2fcd6ca3176bafdd2be8d7d9278ed5f23fddb",
+  "work/fresh3700/day38/digits.npz": "7c14af004cb4f135017772fb64ab1a63b60d6ed8b393049ee1c83613a9eca840",
+  "work/fresh3700/manual0.png": "c8aa5cbc42a35b327557158fc079299c66ceb12bf7cc9fc1588fd71fe82364f3",
+  "work/fresh3700/manual1.png": "d7b8b06ed39cc5b23a03da3917179cb9c05c07fd81d233e49876c8cf7eef5ea2"
+ }
+}

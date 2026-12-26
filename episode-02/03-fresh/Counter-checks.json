@@ -1,0 +1,497 @@
+[
+ {
+  "day": 11,
+  "camera_hash": "8b4bacb6919a9fdb488454de786e603a85552ccbb5c9a88ffc923718576e077b",
+  "motion_hash": "bf5681a73c87464e3d98a504ca0946ca791ef82f0b871d6f8d08d08eff65b2e7",
+  "notes": "Five duplicated counter fragments merged. Two longer constant counters each have one motion run. Alternating direction holds. Spin 219 gave no cutoff despite two repeat measurements. Rotor rates above 0.37 stay inside the original estimator range.",
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 806.52,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   },
+   {
+    "op": "merge",
+    "at": 2324.32,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   },
+   {
+    "op": "merge",
+    "at": 5632.04,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   },
+   {
+    "op": "merge",
+    "at": 6165.48,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   },
+   {
+    "op": "merge",
+    "at": 7039.56,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": [
+   219
+  ]
+ },
+ {
+  "day": 12,
+  "camera_hash": "23252a059c3a8b9a1f167a26275c0025d930382d1c7702d4e4adb0b63cf6ffca",
+  "motion_hash": "f2ce754cf51ec33e17542a8cb983a62539222498e9bd759a2579c0d3144823c5",
+  "notes": "Two short duplicated transition fragments merged. Four long counter intervals have a single track each after a pause. Alternation verified on every accepted decision. Seven missing cutoffs rechecked and excluded. Rotor speeds above 0.37 are within the frozen estimator range.",
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 787.56,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 5525.2,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": [
+   46,
+   53,
+   75,
+   129,
+   139,
+   165,
+   263
+  ]
+ },
+ {
+  "day": 13,
+  "camera_hash": "8d49e1715379135cfd3765abff5001d63aed9a995ccd672a5328ba63a5d84536",
+  "motion_hash": "3a0a55ca15636b06c62ef9f0e6f74d558ab62a53587c650e4f178b2e3cdb1dce",
+  "notes": "Four duplicate counter fragments rejoined. Alternation and counter identity agree across all spins. Two longer intervals and a 0.52s interruption on spin 138 were remeasured. All decisions replayed with the suffix withheld.",
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 1584.44,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 3765.2,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 4261.28,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 6221.76,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 14,
+  "camera_hash": "15ef8764c23f2b2db487d88541c20a78709933189ac67a0ad77b181a0d54ea23",
+  "motion_hash": "62b4544f883559e15fe50ce77161ade8ae8d7976252046548c8f7955c663c1c3",
+  "notes": "Repeated counter at 6333.24 joined to preceding interval. Long pauses checked. All spins alternate and the full displayed count agrees.",
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 6333.24,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 15,
+  "camera_hash": "63389b4ad1fdcde73edf28781d5a84c6e6c3c95857df1bf664c0849cac843a23",
+  "motion_hash": "a902955cbce8eb0340455f0bbc87a989dc0f68261ecb69176e208cdb28355df8",
+  "notes": "Opening counter 13 checked at higher resolution. Eleven transitions restored from persistent counter readings and the rim tracks. Long pauses verified. The alternating directions agree, and spin 137 did not give a valid cutoff even on remeasurement.",
+  "counter_changes": [
+   {
+    "op": "split",
+    "at": 1525.92,
+    "end": 1551.4,
+    "start": 1554.76,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 2495.4,
+    "end": 2519.64,
+    "start": 2522.6,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 2955.6,
+    "end": 2980.96,
+    "start": 2985.24,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 3331.64,
+    "end": 3356.8,
+    "start": 3359.96,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 3731.24,
+    "end": 3758.16,
+    "start": 3760.96,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 4399.04,
+    "end": 4424.44,
+    "start": 4427.6,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 4511.68,
+    "end": 4536.72,
+    "start": 4539.44,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 4881.44,
+    "end": 4907.44,
+    "start": 4910.4,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 5489.64,
+    "end": 5516.44,
+    "start": 5519.4,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 5844.92,
+    "end": 5869.2,
+    "start": 5873.24,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 5930.64,
+    "end": 5956.4,
+    "start": 5959.04,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": [
+   137
+  ]
+ },
+ {
+  "day": 23,
+  "camera_hash": "d2e068a20ba43a088f412e08fa64aa4f2a2a84578ab818208ea68ecfd3ce65d2",
+  "motion_hash": "62532237170b645843aeae073749ee6f447bf581b0ca1e83006883682a48af3d",
+  "notes": "Complete counter sequence, one cutoff per interval, and alternating direction throughout. Rotor rates over 0.37 are diagnostic only and still inside the original sensor range.",
+  "counter_changes": [
+   {
+    "op": "split",
+    "at": 1164.44,
+    "end": 1185.88,
+    "start": 1188.84,
+    "reason": "Counter 47 changes to 48 over a transition at 1186.56 through 1188.04. Two separate rim tracks."
+   },
+   {
+    "op": "merge",
+    "at": 5600.4,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   },
+   {
+    "op": "merge",
+    "at": 5886.72,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   },
+   {
+    "op": "merge",
+    "at": 6196.24,
+    "reason": "Counter repeats after a transition. No spin in the short fragment."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 24,
+  "camera_hash": "71f3ef420e05db44bf5caa033fb49fbc69c2978caab878a4b7b8d44545ab08fd",
+  "motion_hash": "1a7e894d7c353427319896f85577edda981ef64aa7ba5088f5b3c475afe982e3",
+  "notes": {
+   "184": "Multiple rim tracks while counter 183 disappears and resumes. Cannot assign the next result unambiguously."
+  },
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 716.36,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "split",
+    "at": 2079.96,
+    "end": 2107.04,
+    "start": 2109.84,
+    "reason": "Confirmed counters 71, 72 and 73 at higher resolution. Two distinct rim tracks."
+   },
+   {
+    "op": "merge",
+    "at": 3087.24,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 4197.6,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 4989.08,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   },
+   {
+    "op": "merge",
+    "at": 5191.32,
+    "reason": "High resolution recheck shows the counter returns to 183 after it disappears. More than one rim track in this interval. Exclude spin 184 for ambiguous identity."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": [
+   184
+  ]
+ },
+ {
+  "day": 25,
+  "camera_hash": "d7f3921205ce5a53293cc5232d18f5c4b00971b255759ae93d5d9ca3823a3a79",
+  "motion_hash": "68271a9e4f323f9f251f3542d1e806fe41c06dab4f3f57dc2e3d79e451841ade",
+  "notes": "High-resolution spin counters confirmed the first number. Nine transitions were restored using the counter and separate rim tracks. Every accepted decision alternates and replays against its prefix.",
+  "counter_changes": [
+   {
+    "op": "split",
+    "at": 1130.04,
+    "end": 1150.76,
+    "start": 1153.72,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 1253.28,
+    "end": 1271.76,
+    "start": 1274.72,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 3504.68,
+    "end": 3522.32,
+    "start": 3525.08,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 3525.08,
+    "end": 3545.92,
+    "start": 3548.92,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 3736.64,
+    "end": 3755.96,
+    "start": 3758.88,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 4677.24,
+    "end": 4695.52,
+    "start": 4698.4,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 5212.04,
+    "end": 5229.8,
+    "start": 5232.76,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 5120.8,
+    "end": 5140.04,
+    "start": 5147.04,
+    "reason": "Counter changes either side of a transition graphic. Opposite direction rim tracks and two distinct cutoffs."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 26,
+  "camera_hash": "c07ef5352481d5676ad74e453a4810b19518035acc71c476e7fdb9d941778a2b",
+  "motion_hash": "8575b36d43b94dd2e5d756e5d4d90f169cfbec8d9e1e7ce8f2cfdee1bd9c4c63",
+  "notes": "Counter 15 confirmed at higher resolution. Reinspected long pauses and transition fragments locally. Spin 230 never armed above 0.55. Spin 250 has a 1.52 s gap but the direction, counter and pair of qualifying readings are clear. Later playback became unavailable. The first observed cutoff, recalculated on the prefix, stands.",
+  "counter_changes": [
+   {
+    "op": "split",
+    "at": 1130.84,
+    "end": 1153.12,
+    "start": 1156.12,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 1206.12,
+    "end": 1228.36,
+    "start": 1231.32,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "split",
+    "at": 2900.68,
+    "end": 2918.8,
+    "start": 2921.76,
+    "reason": "Printed counter changes across the short blank transition. Distinct motion intervals."
+   },
+   {
+    "op": "merge",
+    "at": 1707.84,
+    "reason": "Short duplicate counter fragment. No separate rim run."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": [
+   230
+  ]
+ },
+ {
+  "day": 27,
+  "camera_hash": "25fde1dacd223772af9c59884e92986dcec5d4e8793d39a2158eafac9749eb6c",
+  "motion_hash": "daa7d6dec5b91c486ded9d3b4fab0b8dfa1b358dd11836a920df595a4867ef43",
+  "notes": "Counter jumps read directly on either side of playback gaps. Count a valid cutoff even if its result is absent on the next frame. No timestamp imputation.",
+  "counter_changes": [],
+  "jump_anchors": {
+   "8714.48": 248,
+   "9632.24": 275
+  },
+  "missing": [
+   186,
+   246,
+   247,
+   248,
+   249,
+   256,
+   257,
+   258,
+   259,
+   261,
+   262,
+   265,
+   266,
+   268,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275
+  ]
+ },
+ {
+  "day": 34,
+  "camera_hash": "3696f02404d70ff169be58b7d05f2509dfbc8b8ffc55bd5a3c094b62714bd96b",
+  "motion_hash": "f98731e89f6fc95d93d7fd96692a5c4e79c502e55f33198d55442dc57ea9acc8",
+  "notes": "Complete counter sequence, one cutoff per interval, and alternating direction throughout. Rotor rates over 0.37 are diagnostic only and still inside the original sensor range.",
+  "counter_changes": [],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 35,
+  "camera_hash": "4e99e7f692c3ad5f1d55f184d242425b476a1973f9f1fa2aed66ef1b41999706",
+  "motion_hash": "4d5972776aab67abf3cb324de4f5900b007a80611e3f8de1987c8cd4a0378930",
+  "notes": "A duplicate fragment of the same counter at 8294.64 was joined to its preceding interval. Longer intervals had one track each. Every call alternated.",
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 8294.64,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 36,
+  "camera_hash": "2efa1805d4dd5f5c90402bb1ddbd18b3e79f81bb2fe5a549c9edfcf5582fc711",
+  "motion_hash": "836853a1bc65daebb71d8864e18e5caf28548a602203f61057423112f379c7f7",
+  "notes": "All 253 test intervals have a unique replayable cutoff and alternate direction. High-resolution counter readings from 41 to 44 confirm the rechecked interval identities.",
+  "counter_changes": [],
+  "jump_anchors": {},
+  "missing": []
+ },
+ {
+  "day": 37,
+  "camera_hash": "49ead72163ea180e258c77435774940b7f35306215ca7a1573414c3a6cdf405b",
+  "motion_hash": "5f6f83a8618b749d728f9ffba4e386534cd9977a744599cd7f77723d1933fb0d",
+  "notes": "Counter jumps read directly on either side of playback gaps. Count a valid cutoff even if its result is absent on the next frame. No timestamp imputation.",
+  "counter_changes": [],
+  "jump_anchors": {
+   "9632.4": 278,
+   "9989.0": 288,
+   "10090.8": 291,
+   "10298.56": 297
+  },
+  "missing": [
+   260,
+   261,
+   263,
+   266,
+   267,
+   269,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   288,
+   291,
+   296,
+   297
+  ]
+ },
+ {
+  "day": 38,
+  "camera_hash": "e0fb2c31abd0327cbe14d891d4cad838d08d531d6abbcf66337327f7b2610f4f",
+  "motion_hash": "c34e662113c7411cbb63e4369360097dfcef7928909d59071380e0f4074681f1",
+  "notes": "Duplicate counter 29 rejoined. One track per interval. All spins alternate and the full displayed count agrees.",
+  "counter_changes": [
+   {
+    "op": "merge",
+    "at": 1113.68,
+    "reason": "Repeated counter or transition fragment. No separate rim motion in the short interval."
+   }
+  ],
+  "jump_anchors": {},
+  "missing": []
+ }
+]
