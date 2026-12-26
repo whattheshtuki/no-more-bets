@@ -1,0 +1,7 @@
+{
+ "form.json": "10311fcae847f298a97a9267d6670b72f04bbadd9caf1aa8cd4f7b9f2de9dcc7",
+ "requests/batch01/forecast.txt": "191636164c434daeceb422c46f2735f546606963e397ee44cd99cbf217809623",
+ "requests/batch02/forecast.txt": "8fda610289570f3926444c55ffb69612be549ea5b7190722cfd288c124c93d57",
+ "requests/batch03/forecast.txt": "b19ee0aaa3eb6cabd423ba1681ca73b0cc6f8e7f71906506a104c858c894f0e8",
+ "analysis/key.json": "609b3dcf3f05c39f3085cdf7cbff5f65c3e6acb9fd33af5834953f70d612af2f"
+}
