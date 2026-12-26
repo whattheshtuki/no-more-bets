@@ -1,0 +1,14 @@
+{
+ "created": "2026-12-21T06:47:06.067203+11:00",
+ "files": {
+  "work/klaus/Plan.md": "ab06e0f9362bb23cf2ceccb48e8d2ebed1f105ea06021bc4b9ec145bf1575aed",
+  "work/klaus/trigger.py": "f46b3ae04ee9df809cd570fc4c46eba8b6f2a46fafdf14ff219f6c011d11a303",
+  "work/klaus/pass1-forecast.txt": "60c46c33373156c062353c4a7ad70078609bf5fe64de27ce16c09051a23e17dc",
+  "work/klaus/pass1-form.json": "269c8687ea864616242e761b7dc8c6352c2ab512fe3b79041c450663b8f19dc6",
+  "work/klaus/pass2-forecast.txt": "e0e9f21b7a3a1f230bf909ade1f2309f3d9205de465c901ff381dc59076e4421",
+  "work/klaus/pass2-form.json": "10311fcae847f298a97a9267d6670b72f04bbadd9caf1aa8cd4f7b9f2de9dcc7",
+  "work/ep2v6/grade.py": "f87e2dcdd3527c2dbccf718ca12e9c3fa8beab46f574ce82857a850f0b9fd9d7",
+  "work/thousand/makeblind.py": "13d8c4f5b27a1d9beca34036d9459181500a5e3f4c527ceca9091a2a54a2cd5d",
+  "work/ep2v6/timingtest/ask.py": "772710723198240a635dbea6a6c5d2a0d39c8b69e657ea40b45aa13f827443fd"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "created": "2026-12-21T07:36:09.522318+11:00",
+ "files": {
+  "work/klaus/input-lock.json": "078d7770acb4e94245e8e3a2db9eb4eacd5dcfee0b642f1417d7daed06f3075a",
+  "work/klaus/pass1/answers/batch01.json": "3390a4951692ab7098fe8d0ad2bb61d38316a617000436b3e1c6e5c204a9c204",
+  "work/klaus/pass1/answers/batch02.json": "e35a4d7bf9647790eb05d236b404877505cbc319ef3b96801453248ffaf7d217",
+  "work/klaus/pass1/answers/batch03.json": "1830a88f3c6e0c96547874991e5ceb5da5ef24b0a1edb2d3fc129357281c228f",
+  "work/klaus/pass2/answers/batch01.json": "836d90ca7e924f09ae31076b73d9c645527d5ee193d47a4d574e91d41f16efa1",
+  "work/klaus/pass2/answers/batch02.json": "f36734e37dd3c8b8c537cffd1eca5daa2ccf71290fa4aa0234e8a9773626cced",
+  "work/klaus/pass2/answers/batch03.json": "4b85b56f87e1561a402f2fe6af612b2aa7a2e0f790ab0ad351aec56e28356b84",
+  "work/klaus/provenance.json": "6ea4a428288027e24d211c05df240be22e7562dc51f95eb68ff25daaccfd7099",
+  "work/klaus/predictions.csv": "6e5ff1390d002a33181d6211d987dcd098441503e3b9a0550f2664fc7f20b070"
+ }
+}
